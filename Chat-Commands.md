@@ -99,7 +99,7 @@
 | `captaincap` | Captain Cap |
 | `libracrest` | Libra Crest |
 | `geminicrest` | Gemini Crest |
-| `mobiouscrest` | Mobious Crest |
+| `mobiuscrest` | Mobius Crest |
 | `sandcoin` | Sand Coin |
 | `rivercoin` | River Coin |
 | `suncoin` | Sun Coin |
